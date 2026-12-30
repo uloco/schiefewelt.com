@@ -1,4 +1,7 @@
 {
+  "rewrites": [
+    { "source": "/feed.csv", "destination": "/api/feed" }
+  ],
   "redirects": [
     {
       "source": "/",
@@ -6,7 +9,7 @@
       "permanent": false
     },
     {
-      "source": "/:path(.*)",
+      "source": "/:path((?!api/|feed\\.csv).*)",
       "destination": "https://www.schiefewelt.com/:path",
       "permanent": false
     }
